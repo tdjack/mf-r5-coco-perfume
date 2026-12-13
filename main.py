@@ -35,20 +35,19 @@ def render() -> str:
         return ", ".join(f"{name} {drops}" for name, drops in items)
 
     lines = [
-        "Parisian Citrus Rose (original inspired-by blend, 10 ml)",
-        "You need: 10 ml spray bottle, perfumer's alcohol, skin-safe "
-        "essential/fragrance oils, a dropper.",
-        f"1) Base first: {fmt('base')} drops.",
-        f"2) Heart: {fmt('heart')} drops - lychee bridges citrus to rose.",
-        f"3) Top: {fmt('top')} drops. Total {total_drops} drops "
+        "Citrus Rose at Dawn (original inspired-by blend, 10 ml)",
+        "Need: 10 ml spray bottle, perfumer's alcohol, skin-safe "
+        "essential/fragrance oils, dropper. All amounts are drops.",
+        f"1) Base first, in the bottle: {fmt('base')}.",
+        f"2) Heart: {fmt('heart')} - lychee bridges citrus into rose.",
+        f"3) Top: {fmt('top')}. Total {total_drops} drops "
         f"(~{oil_ml:.1f} ml, {dilution:.0f}%).",
         f"4) Top up to 10 ml with perfumer's alcohol (~{alcohol_ml:.1f} ml), "
-        "cap and shake 30 seconds.",
-        "5) Rest in the dark 48 hours, shaking daily. Patch-test first; "
-        "keep off eyes and broken skin, and follow each oil supplier's "
-        "skin-use limits.",
-        "Bright orange-bergamot opens, rose-jasmine-lychee blooms, then "
-        "patchouli, vetiver, vanilla and white musk linger.",
+        "cap, shake 30 seconds.",
+        "5) Rest dark 48 hours, shaking daily. Patch-test; keep off eyes "
+        "and broken skin; follow each supplier's skin-use limits.",
+        "Sparkling orange-bergamot, a rose-jasmine-lychee heart, then "
+        "patchouli, vetiver, vanilla and white musk close to the skin.",
     ]
     text = "\n".join(lines) + "\n"
     assert 1 <= len(text) <= 800, len(text)
