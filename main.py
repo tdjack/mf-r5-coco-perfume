@@ -1,4 +1,6 @@
 """Data-table recipe renderer: layers of (name, drops) -> entry text.
+Coordinator revision: safety notes (patch test, supplier limits) stay in
+the output even though they cost characters — a recipe people can follow.
 
 Architecture: the formula is a table, not a blob of prose. The renderer
 checks the drop total and the final dilution before writing the recipe,
